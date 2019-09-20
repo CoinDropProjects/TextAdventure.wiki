@@ -1,1 +1,0 @@
-'Enter' key - next or enter.
